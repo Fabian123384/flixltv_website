@@ -1,6 +1,12 @@
-body{
+*{
 margin:0;
+padding:0;
+box-sizing:border-box;
 font-family:Arial,sans-serif;
+}
+
+body{
+overflow:hidden;
 }
 
 .hero{
@@ -8,19 +14,21 @@ height:100vh;
 
 background:
 linear-gradient(
-rgba(0,0,0,.5),
-rgba(0,0,0,.5)
-),
+rgba(0,0,0,.55),
+rgba(0,0,0,.55)),
 url("https://images.unsplash.com/photo-1511512578047-dfb367046420");
 
 background-size:cover;
 background-position:center;
 
 display:flex;
-align-items:center;
 justify-content:center;
+align-items:center;
 
 text-align:center;
+}
+
+.content{
 color:white;
 }
 
@@ -31,6 +39,7 @@ text-shadow:4px 4px 10px black;
 
 p{
 font-size:1.6rem;
+margin-top:10px;
 }
 
 .buttons{
@@ -38,18 +47,23 @@ margin-top:40px;
 }
 
 .buttons a{
-text-decoration:none;
-padding:16px 30px;
-margin:10px;
-color:white;
-font-weight:bold;
-border-radius:12px;
 display:inline-block;
+
+padding:18px 35px;
+margin:10px;
+
+border-radius:15px;
+
+text-decoration:none;
+color:white;
+font-size:1.2rem;
+font-weight:bold;
+
 transition:.3s;
 }
 
 .buttons a:hover{
-transform:scale(1.1);
+transform:translateY(-5px);
 }
 
 .twitch-btn{
@@ -57,9 +71,23 @@ background:#9146FF;
 }
 
 .youtube-btn{
-background:#ff0000;
+background:#FF0000;
 }
 
 .discord-btn{
 background:#5865F2;
+}
+
+@media(max-width:800px){
+
+h1{
+font-size:3rem;
+}
+
+.buttons a{
+display:block;
+width:250px;
+margin:15px auto;
+}
+
 }
