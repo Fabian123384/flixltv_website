@@ -1,0 +1,123 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#111827;
+    color:white;
+}
+
+.hero{
+    height:100vh;
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,.6),
+    rgba(0,0,0,.6)
+    ),
+    url("https://images.unsplash.com/photo-1627856013091-fed6e4e30025");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.overlay h1{
+    font-size:6rem;
+    text-shadow:5px 5px #000;
+}
+
+.overlay p{
+    margin-top:15px;
+    font-size:1.4rem;
+}
+
+.social-buttons{
+    margin-top:40px;
+}
+
+.social-buttons a{
+    display:inline-block;
+    padding:15px 35px;
+    margin:10px;
+    border-radius:15px;
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.social-buttons a:hover{
+    transform:scale(1.08);
+}
+
+.twitch-btn{
+    background:#9146FF;
+}
+
+.youtube-btn{
+    background:#FF0000;
+}
+
+.discord-btn{
+    background:#5865F2;
+}
+
+.features{
+    padding:80px 20px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    background:#0f172a;
+}
+
+.box{
+    width:300px;
+    background:#1f2937;
+    padding:25px;
+    border-radius:20px;
+    border:2px solid #4CAF50;
+    transition:.3s;
+}
+
+.box:hover{
+    transform:translateY(-10px);
+}
+
+.smp{
+    padding:80px 20px;
+    text-align:center;
+    background:#166534;
+}
+
+.smp h2{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:black;
+}
+
+@media(max-width:800px){
+
+    .overlay h1{
+        font-size:3rem;
+    }
+
+    .social-buttons a{
+        display:block;
+        width:250px;
+        margin:15px auto;
+    }
+}
